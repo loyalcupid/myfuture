@@ -1,0 +1,5 @@
+{
+  "name": "Future You Simulator",
+  "description": "A simulation app predicting your status 10 years from now based on current habits.",
+  "requestFramePermissions": []
+}
